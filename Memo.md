@@ -3,8 +3,6 @@ This is a memo to remind you available stuff when you write a Cleep action.
 ## Language
 For now an action must be written in Python2.7. This is mandatory because your action is run within Cleep which is written in Python2.7
 
-> Python2.7 won't be supported passing January 1 2020 (see [PEP-373](https://www.python.org/dev/peps/pep-0373/)) and it is plan to migrate Cleep to Python3.X as soon as possible.
-
 ## Imports
 You can use python import feature directly in your action to use extra functions (typically it is often useful to import time library to format time)
 
