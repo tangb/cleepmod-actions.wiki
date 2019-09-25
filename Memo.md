@@ -1,17 +1,17 @@
 This is a memo to remind you available stuff when you write a Cleep action.
 
-## Language
+# Language
 For now an action must be written in Python2.7. This is mandatory because your action is run within Cleep which is written in Python2.7
 
-## Imports
+# Imports
 You can use python import feature directly in your action to use extra functions (typically it is often useful to import time library to format time)
 
-## Available variables
+# Available variables
 
-### logger
+## logger
 This variable must be used to log messages. Using it also allows you to debug your script directly in Actions application
 
-### event
+## event
 This variable will contain received event that triggers your action.
 > For now this variable is available only during action execution but not during debug session
 
@@ -26,25 +26,54 @@ Event is a Python dict:
 }
 ```
 
-### Available functions
+# Available functions
 
-### command
+## command()
 Command function will help you interact with other applications to trigger something or simply request data from application.
 
-A command will always return response like this:
+### Parameters
+```
+command(command_name, recipient, parameters, timeout)
+  - command_name (str): command name. See application API documentation.
+  - recipient (str): name of application that holds the command.
+  - parameters (dict): dict of parameters to send to command. By default None.
+  - timeout (float): max duration of command. Default 3 seconds.
+```
+
+### Response
 ```
 {
     error (bool): True if command failed for any reason
     message (str): error message if error occured. Can be None
-    data (any): response data. Can contains any data type (bool, str, dict, list...). Can be None if command returns nothing
+    data (any): response data. Can contains any data type. Can be None if command returns nothing
 }
 ```
 
 It is recommand to always check response error flag to avoid errors in rest of your action.
 
+### Example
 The example below illustrates how to display sunset of the day:
 ```python
 sun_times = command('get_sun', 'parameters')
 if not sun_times['error']:
     logger.info('Sunset @ %s' % time.ctime(sun_times['data']['sunset']))
+```
+
+## var_defined()
+Use this function to check if a variable is defined. It is useful to declare and init variables and to avoid crash during execution.
+
+### Parameters
+```
+var_defined(variable_name):
+  - variable_name (str): name of the variable
+```
+
+### Response
+Returns True if specified variable name if already defined. Otherwise returns False which means you need to initialize it before using it.
+
+### Example
+```python
+if not var_defined('name'):
+  name = 'tangb'
+logger.info('My name is "%s"' % name)
 ```
