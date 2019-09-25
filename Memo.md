@@ -6,6 +6,9 @@ For now an action must be written in Python2.7. This is mandatory because your a
 # Imports
 You can use python import feature directly in your action to use extra functions (typically it is often useful to import time library to format time)
 
+# Header
+The action header is a comment you can use to describe or explain something in your action.
+
 # Available variables
 
 ## logger
