@@ -1,9 +1,8 @@
-# Welcome to the cleepmod-actions wiki!
-
 ## Description
 An action is a python script executed every time an event is received by the application.
 
-For now an action must be written in Python2.7.
+For now an action must be written in Python2.7. This is mandatory because your action is run within Cleep which is written in Python2.7
+
 > Python2.7 won't be supported passing January 1 2020 (see [PEP-373](https://www.python.org/dev/peps/pep-0373/)) and it is planned to migrate Cleep to Python3.X as soon as possible.
 
 ## How it works
