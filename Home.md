@@ -15,4 +15,4 @@ To help you to create action, you will find some variables and functions (see [M
 ## Use cases
 * create your own cron job using [parameters.time.now](https://github.com/tangb/cleepmod-parameters/blob/master/backend/parametersTimeNowEvent.py) event
 * send an email when a [sensors.motion.on](https://github.com/tangb/cleepmod-sensors/blob/master/backend/sensorsMotionOnEvent.py) event is triggered
-* anyway it offers you to create all you can imagine ;-)
+* ... anyway it offers you to create all you can imagine ;-)
