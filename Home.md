@@ -13,6 +13,6 @@ It's your job to filter useful events (or not) according to your needs and to ex
 To help you to create action, you will find some variables and functions (see [Memo](Memo)). You will also find in action editor a debug area that allows you to execute your action and get outputs.
 
 ## Use cases
-* create your own cron job using [parameters.time.now](https://github.com/tangb/cleepmod-parameters/blob/master/backend/parametersTimeNowEvent.py) event
-* send an email when a [sensors.motion.on](https://github.com/tangb/cleepmod-sensors/blob/master/backend/sensorsMotionOnEvent.py) event is triggered
+* Create your own cron job using [parameters.time.now](https://github.com/tangb/cleepmod-parameters/blob/master/backend/parametersTimeNowEvent.py) event
+* Send an email when a [sensors.motion.on](https://github.com/tangb/cleepmod-sensors/blob/master/backend/sensorsMotionOnEvent.py) event is triggered
 * ... anyway it offers you to create all you can imagine ;-)
