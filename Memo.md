@@ -15,6 +15,16 @@ This area is also used by system to store useful informations. But you can't rea
 
 ## logger
 This variable must be used to log messages. Using it also allows you to debug your script directly in Actions application
+```
+# log messages in your application
+logger.debug('This is a debug message')
+logger.info('This is an info message')
+logger.warn('This is a warning message')
+logger.error('This is an error message')
+logger.fatal('This is a fatal message')
+```
+
+Logger variable refers to a Python logger instance which name is your script name.
 
 ## event
 This variable will contain received event that triggers your action.
