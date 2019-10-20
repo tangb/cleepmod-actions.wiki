@@ -44,7 +44,7 @@ Event is a Python dict:
 # Available functions
 
 ## command()
-Command function will help you interact with other applications to trigger something or simply request data from application.
+Command function will help you interact with other applications to trigger something or simply request data from other application.
 
 ### Parameters
 ```
