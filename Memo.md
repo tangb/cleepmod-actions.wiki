@@ -1,4 +1,4 @@
-This is a memo to remind you available stuff when you write a Cleep action.
+This is a memo to remind you available helpers when you write a Cleep action.
 
 # Language
 For now an action must be written in Python2.7. This is mandatory because your action will run within Cleep which is written in Python2.7
