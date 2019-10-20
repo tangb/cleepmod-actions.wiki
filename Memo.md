@@ -9,6 +9,8 @@ You can use python import feature directly in your action to use extra functions
 # Header
 The action header is a comment area you can use to describe or explain something in your action.
 
+This area is also used by system to store useful informations. But you can't read it using this editor.
+
 # Available variables
 
 ## logger
